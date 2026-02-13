@@ -1,0 +1,6 @@
+version: "3"
+
+tasks:
+  exp:
+    cmds:
+      - rustc --target wasm32-wasip2 playground/examples/{{ .CLI_ARGS }}.rs -o playground/build/{{ .CLI_ARGS }}.wasm
